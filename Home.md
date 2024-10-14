@@ -1,4 +1,4 @@
-<h1 align="center">Welcome to the Grocery Items Management Application Wiki!</h1>
+<h1 align="center">Welcome to the Grocery Items Management Application</h1>
 <h3 align="center">A Microservice Application Based Architecture</h3>
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/main-logo.png" width="25%">
