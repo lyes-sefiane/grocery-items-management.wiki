@@ -9,6 +9,7 @@
 
 * [Grocery Items Management Application Infrastructure][infrastructure]
 * [Grocery Items Management RESTFul Webservice Design][restful-webservice-design]
+* [Grocery Items Management Swagger UI](https://lyes-sefiane.github.io/grocery-items-management-application/)
 * [Grocery Items Management User Interface][ui]
 
 [home]: https://github.com/lyes-sefiane/grocery-items-management-application/wiki
