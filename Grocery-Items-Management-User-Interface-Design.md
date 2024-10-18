@@ -5,5 +5,5 @@
 
 # Activity Diagram
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/GroceryItemsManagementDesktopUiActivityDiagram.png" height="300">
+<img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/GroceryItemsManagementDesktopUiActivityDiagram.png">
 </p>
