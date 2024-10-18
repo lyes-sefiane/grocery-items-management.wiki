@@ -1,5 +1,5 @@
 <h1 align="center">Welcome to the Grocery Items Management Application</h1>
-<h3 align="center">A Microservice Application Based Architecture</h3>
+<h3 align="center">A Desktop Application Oriented Microservice Architecture</h3>
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/main-logo.png" width="25%">
 </p>
