@@ -1,5 +1,12 @@
 # Sequence Diagram
 
+
+## Register Grocery Items
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/GroceryItemsManagementRegisterSequenceDiagram.png" width="100%">
+</p> 
+
 ## Find All Grocery Items
 
 <p align="center">
