@@ -1,4 +1,4 @@
-# Sequence Diagram
+# Grocery Items Management Sequence Diagrams
 
 
 ## Register Grocery Item
