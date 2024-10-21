@@ -12,3 +12,9 @@
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/GroceryItemsManagementEditSequenceDiagram.png" width="100%">
 </p> 
+
+## Delete Grocery Item
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/GroceryItemsManagementDeleteSequenceDiagram.png" width="100%">
+</p> 
