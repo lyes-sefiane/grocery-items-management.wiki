@@ -1,7 +1,7 @@
 # Sequence Diagram
 
 
-## Register Grocery Items
+## Register Grocery Item
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/GroceryItemsManagementRegisterSequenceDiagram.png" width="100%">
