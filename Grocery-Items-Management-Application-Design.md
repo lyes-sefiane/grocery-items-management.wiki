@@ -25,3 +25,10 @@
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/GroceryItemsManagementDeleteSequenceDiagram.png" width="100%">
 </p> 
+
+
+# Swagger UI Sequence Diagram
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/GroceryItemsManagementSwaggerUiSequenceDiagram.png" width="100%">
+</p> 
