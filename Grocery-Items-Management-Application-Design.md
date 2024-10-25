@@ -32,3 +32,8 @@
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/GroceryItemsManagementSwaggerUiSequenceDiagram.png" width="100%">
 </p> 
+
+# Grocery Items Management Use Case Diagram
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/GroceryItemsManagementUseCaseDiagram.png" width="100%">
+</p> 
