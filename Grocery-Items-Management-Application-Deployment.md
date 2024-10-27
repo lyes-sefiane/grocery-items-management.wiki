@@ -36,6 +36,10 @@ Start Grocery Items Management Application Microservice ...
  ✔ Container grocery-items-management-api-gateway               Started                                                                                  5.7s 
 ```
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-sefiane/grocery-items-management-application/images/docker-desktop.PNG" width="100%">
+</p>
+
 ## Grocery Items Management Application User Interface
 
 ```bash
