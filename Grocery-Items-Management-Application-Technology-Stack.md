@@ -1,5 +1,6 @@
 **Table Of Contents**
 * [JavaFx](#java-fx)
+* [Zipkin](#zipkin)
 * [Spring Cloud](#spring-cloud)
 * [Spring Boot](#spring-boot)
 * [Spring Data](#spring-data)
@@ -18,7 +19,14 @@
 <img src="https://raw.githubusercontent.com/openjfx/openjfx.github.io/refs/heads/develop/static/images/javafx-shadow.png" width="40%"/>
 </p>
 
-"_[JavaFX](https://openjfx.io/) is a [software platform](https://en.wikipedia.org/wiki/Computing_platform) for creating and delivering [desktop applications](https://en.wikipedia.org/wiki/Application_software), as well as [rich web applications](https://en.wikipedia.org/wiki/Rich_web_applications) that can run across a wide variety of devices. JavaFX has support for [desktop computers](https://en.wikipedia.org/wiki/Desktop_computer) and [web browsers](https://en.wikipedia.org/wiki/Web_browser)[[citation needed](https://en.wikipedia.org/wiki/Wikipedia:Citation_needed)] on [Microsoft Windows](https://en.wikipedia.org/wiki/Microsoft_Windows), [Linux](https://en.wikipedia.org/wiki/Linux) (including [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi)), and [macOS](https://en.wikipedia.org/wiki/MacOS), as well as mobile devices running [iOS](https://en.wikipedia.org/wiki/IOS) and [Android](https://en.wikipedia.org/wiki/Android_(operating_system)), through Gluon Mobile._"[[1]](https://en.wikipedia.org/wiki/JavaFX)
+"_[JavaFX](https://openjfx.io/) is a [software platform](https://en.wikipedia.org/wiki/Computing_platform) for creating and delivering [desktop applications](https://en.wikipedia.org/wiki/Application_software), as well as [rich web applications](https://en.wikipedia.org/wiki/Rich_web_applications) that can run across a wide variety of devices. JavaFX has support for [desktop computers](https://en.wikipedia.org/wiki/Desktop_computer) and [web browsers](https://en.wikipedia.org/wiki/Web_browser)[[citation needed](https://en.wikipedia.org/wiki/Wikipedia:Citation_needed)] on [Microsoft Windows](https://en.wikipedia.org/wiki/Microsoft_Windows), [Linux](https://en.wikipedia.org/wiki/Linux) (including [Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi)), and [macOS](https://en.wikipedia.org/wiki/MacOS), as well as mobile devices running [iOS](https://en.wikipedia.org/wiki/IOS) and [Android](https://en.wikipedia.org/wiki/Android_(operating_system)), through Gluon Mobile._"[[0]](https://en.wikipedia.org/wiki/JavaFX)
+
+# Zipkin
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/zipkin.png" width="25%"/>
+</p>
+
+"_Zipkin is a distributed tracing system. It helps gather timing data needed to troubleshoot latency problems in service architectures. Features include both the collection and lookup of this data._" [[1]](https://zipkin.io/)
 
 # Spring Cloud
 
