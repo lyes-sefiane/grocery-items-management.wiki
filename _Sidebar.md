@@ -8,6 +8,8 @@ Table Of Contents
 * [Grocery Items Management User Interface Design][user-interface-design]
 * [Grocery Items Management RESTFul Webservice Design][restful-webservice-design]
 * [Grocery Items Management RESTful Webservice Swagger UI](https://lyes-sefiane.github.io/grocery-items-management-application/)
+* [Grocery Items Management Application Deployment](https://github.com/lyes-sefiane/grocery-items-management-application/wiki/Grocery-Items-Management-Application-Deployment)
+
 
 
 [home]: https://github.com/lyes-sefiane/grocery-items-management-application/wiki
@@ -17,3 +19,4 @@ Table Of Contents
 [global-design]: https://github.com/lyes-sefiane/grocery-items-management-application/wiki/Grocery-Items-Management-Application-Design
 [infrastructure]: https://github.com/lyes-sefiane/grocery-items-management-application/wiki/Grocery-Items-Management-Application-Infrastructure
 [restful-webservice-design]: https://github.com/lyes-sefiane/grocery-items-management-application/wiki/Grocery-Items-Management-RESTFul-Webservice-Design
+[deployment]: https://github.com/lyes-sefiane/grocery-items-management-application/wiki/Grocery-Items-Management-Application-Deployment
